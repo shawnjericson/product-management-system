@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "menu": {
+      "commandName": "Project"
+    },
+    "demo": {
+      "commandName": "Project",
+      "commandLineArgs": "demo"
+    }
+  }
+}
